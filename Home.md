@@ -10,16 +10,16 @@ accuracy: Determines how random the images are (When set to 1 or lower gives an 
 saveto: The filepath you want to save the result to
 
 # Example:
-`import cv2
-import cat_image_mosaic
+    import cv2
+    import cat_image_mosaic
+    
+    cats_filepath = "./cat_images"
 
-cats_filepath = "./cat_images"
+    cat_images = cat_image_mosaic.create_img_array(images_filepath=cats_filepath, img_size=25)
+    im = cv2.imread("input6.png")
+    
+    cat_image_mosaic.create_mosaic(img=im, images_tuple=cat_images, resolution=75, cat_size=25, accuracy=5, logs=True)
 
-cat_images = cat_image_mosaic.create_img_array(images_filepath=cats_filepath, img_size=25)
-im = cv2.imread("input6.png")
-
-cat_image_mosaic.create_mosaic(img=im, images_tuple=cat_images, resolution=75, cat_size=25, accuracy=5, logs=True)
-`
 Input Image:
 
 ![input6](https://github.com/Schlafhase/img2cat/assets/106097366/95c5b0d7-d552-4faf-98c1-a012cf740c48)
