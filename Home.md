@@ -20,6 +20,8 @@ The function `create_mosaic` takes 6 arguments:
     
     cat_image_mosaic.create_mosaic(img=im, images_tuple=cat_images, resolution=75, cat_size=25, accuracy=5, logs=True)
 
+I used a public dataset with 9000 cat images for the example (https://www.kaggle.com/datasets/crawford/cat-dataset)
+
 Input Image:
 
 ![input6](https://github.com/Schlafhase/img2cat/assets/106097366/95c5b0d7-d552-4faf-98c1-a012cf740c48)
