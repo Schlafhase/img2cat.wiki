@@ -2,12 +2,12 @@
 
 ### How to use the Function
 The function `create_mosaic` takes 6 arguments:
-img: The Image you want to convert as a numpy array
-images_tuple: A tuple created by giving the `create_img_array` function the filepath of your (cat) images and the size you want them to be
-resolution: How much the input image gets pixelated (Higher values result in a lower quality)
-cat_size: How big one (cat) image should be (Should be the same as in the `create_img_array` function for best results)
-accuracy: Determines how random the images are (When set to 1 or lower gives an error for some reason) (Set to 2 for the most accurate image)
-saveto: The filepath you want to save the result to
+* img: The Image you want to convert as a numpy array
+* images_tuple: A tuple created by giving the `create_img_array` function the filepath of your (cat) images and the size you want them to be
+* resolution: How much the input image gets pixelated (Higher values result in a lower quality)
+* cat_size: How big one (cat) image should be (Should be the same as in the `create_img_array` function for best results)
+* accuracy: Determines how random the images are (When set to 1 or lower gives an error for some reason) (Set to 2 for the most accurate image)
+* saveto: The filepath you want to save the result to
 
 # Example:
     import cv2
